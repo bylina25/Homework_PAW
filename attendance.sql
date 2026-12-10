@@ -44,12 +44,13 @@ CREATE TABLE IF NOT EXISTS `user_account` (
 --
 
 INSERT INTO `user_account` (`user_id`, `username`, `password`, `email`, `role`) VALUES
-(1, 'm.hemili', 'homework', 'm.hemili@gmail.com', 'prof'),
-(2, 'lina.hachelef', 'homework', 'lina.hachelef@gmail.com', 'student'),
-(3, 'louisa.mostefai', 'homework', 'louisa.mostefai@gmail.com', 'student'),
-(4, 'lyna.benlaksira', 'homework', 'lyna.benlaksira@gmail.com', 'student'),
-(5, 'racem.bouchaita', 'homework', 'racem.bouchaita@gmail.com', 'student'),
-(6, 'riad.afroun', 'homework', 'riad.afroun@gmail.com', 'student');
+(1, 'admin', 'homework', 'admin@gmail.com', 'admin')
+(2, 'm.hemili', 'homework', 'm.hemili@gmail.com', 'prof'),
+(3, 'lina.hachelef', 'homework', 'lina.hachelef@gmail.com', 'student'),
+(4, 'louisa.mostefai', 'homework', 'louisa.mostefai@gmail.com', 'student'),
+(5, 'lyna.benlaksira', 'homework', 'lyna.benlaksira@gmail.com', 'student'),
+(6, 'racem.bouchaita', 'homework', 'racem.bouchaita@gmail.com', 'student'),
+(7, 'riad.afroun', 'homework', 'riad.afroun@gmail.com', 'student');
 COMMIT;
 
 /*!40101 SET CHARACTER_SET_CLIENT=@OLD_CHARACTER_SET_CLIENT */;
