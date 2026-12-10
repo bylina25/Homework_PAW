@@ -44,7 +44,7 @@ CREATE TABLE IF NOT EXISTS `user_account` (
 --
 
 INSERT INTO `user_account` (`user_id`, `username`, `password`, `email`, `role`) VALUES
-(1, 'admin', 'homework', 'admin@gmail.com', 'admin')
+(1, 'admin', 'homework', 'admin@gmail.com', 'admin'),
 (2, 'm.hemili', 'homework', 'm.hemili@gmail.com', 'prof'),
 (3, 'lina.hachelef', 'homework', 'lina.hachelef@gmail.com', 'student'),
 (4, 'louisa.mostefai', 'homework', 'louisa.mostefai@gmail.com', 'student'),
