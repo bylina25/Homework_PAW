@@ -1,0 +1,97 @@
+/* mohamed racem bouchaita A1 */
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #FFFFFF;
+    color: #1D3557;
+}
+
+/* Navigation Bar */
+.navbar {
+    display: flex;
+    flex-direction: row;
+    gap: 25px;
+    background-color: #1D3557;
+    padding: 18px;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+}
+
+/* Page Layout */
+.layout {
+    display: flex;
+    min-height: 85vh;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 180px;
+    background-color: #F1F5F9;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.sidebar a {
+    color: #1D3557;
+    text-decoration: none;
+}
+
+/* Main Content */
+.main-content {
+    flex: 1;
+    padding: 25px;
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+h1 {
+    font-size: 24px;
+}
+
+h2 {
+    font-size: 20px;
+}
+
+/* Student Count */
+.count-section {
+    background-color: #F1F5F9;
+    padding: 15px;
+    margin-bottom: 25px;
+    border-radius: 8px;
+}
+
+#studentCount {
+    font-size: 18px;
+    font-weight: bold;
+}
+
+#message {
+    color: green;
+}
+
+/* Attendance Table */
+table {
+    width: 100%;
+    background-color: #E8F1FA;
+    color: #1D3557;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 12px;
+    text-align: center;
+    border: 1px solid #B8CDE0;
+}
+
+th {
+    background-color: #1D3557;
+    color: white;
+}
